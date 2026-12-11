@@ -6,8 +6,10 @@ description: Zany 的开源作品：DToken-Go 认证授权框架、BrowserFlow �
 ---
 
 <section class="oss-showcase" aria-label="Zany 的开源项目">
+  <header class="oss-intro"><span>BUILT &amp; SHARED</span><h2>把想法，写成开源。</h2><p>从认证授权到浏览器自动化，再到实时通信。这里是我持续打磨的三个项目。</p></header>
   <div class="oss-project-grid">
     <article class="oss-project oss-featured" aria-labelledby="oss-dtoken-title">
+      <div class="oss-project-content">
       <div class="oss-project-heading">
         <span class="oss-project-icon" aria-hidden="true"><i class="fas fa-key"></i></span>
         <span class="oss-category">认证与授权</span>
@@ -26,8 +28,17 @@ description: Zany 的开源作品：DToken-Go 认证授权框架、BrowserFlow �
         <a class="oss-action oss-action-primary" href="https://github.com/Zany2/dtoken-go" target="_blank" rel="noopener noreferrer" aria-label="查看 DToken-Go 源码"><i class="fab fa-github" aria-hidden="true"></i> 查看源码 <span aria-hidden="true">↗</span></a>
         <a class="oss-action" href="https://github.com/Zany2/dtoken-go/blob/main/README_zh.md" target="_blank" rel="noopener noreferrer" aria-label="阅读 DToken-Go 中文文档">中文文档 <span aria-hidden="true">→</span></a>
       </footer>
+      </div>
+      <figure class="oss-history" aria-labelledby="oss-dtoken-history">
+        <figcaption id="oss-dtoken-history"><span>STAR HISTORY</span><strong>每一颗 Star，都是一份支持</strong></figcaption>
+        <a class="oss-history-chart" href="https://www.star-history.com/#Zany2/dtoken-go&amp;Date" target="_blank" rel="noopener noreferrer" aria-label="查看 DToken-Go 的 GitHub 星标历史">
+          <img src="https://api.star-history.com/svg?repos=Zany2/dtoken-go&amp;type=Date" width="640" height="440" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="DToken-Go 的 GitHub 星标历史曲线；图表暂不可用时可点击查看历史">
+        </a>
+        <a class="oss-history-link" href="https://www.star-history.com/#Zany2/dtoken-go&amp;Date" target="_blank" rel="noopener noreferrer">查看完整星标历史 <span aria-hidden="true">↗</span></a>
+      </figure>
     </article>
     <article class="oss-project" aria-labelledby="oss-browserflow-title">
+      <div class="oss-project-content">
       <div class="oss-project-heading">
         <span class="oss-project-icon" aria-hidden="true"><i class="fas fa-window-maximize"></i></span>
         <span class="oss-category">浏览器自动化</span>
@@ -46,8 +57,17 @@ description: Zany 的开源作品：DToken-Go 认证授权框架、BrowserFlow �
         <a class="oss-action oss-action-primary" href="https://github.com/Zany2/browserflow" target="_blank" rel="noopener noreferrer" aria-label="查看 BrowserFlow 源码"><i class="fab fa-github" aria-hidden="true"></i> 查看源码 <span aria-hidden="true">↗</span></a>
         <a class="oss-action" href="https://github.com/Zany2/browserflow/blob/main/README_zh.md" target="_blank" rel="noopener noreferrer" aria-label="阅读 BrowserFlow 中文文档">中文文档 <span aria-hidden="true">→</span></a>
       </footer>
+      </div>
+      <figure class="oss-history" aria-labelledby="oss-browserflow-history">
+        <figcaption id="oss-browserflow-history"><span>STAR HISTORY</span><strong>每一颗 Star，都是一份支持</strong></figcaption>
+        <a class="oss-history-chart" href="https://www.star-history.com/#Zany2/browserflow&amp;Date" target="_blank" rel="noopener noreferrer" aria-label="查看 BrowserFlow 的 GitHub 星标历史">
+          <img src="https://api.star-history.com/svg?repos=Zany2/browserflow&amp;type=Date" width="640" height="440" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="BrowserFlow 的 GitHub 星标历史曲线；图表暂不可用时可点击查看历史">
+        </a>
+        <a class="oss-history-link" href="https://www.star-history.com/#Zany2/browserflow&amp;Date" target="_blank" rel="noopener noreferrer">查看完整星标历史 <span aria-hidden="true">↗</span></a>
+      </figure>
     </article>
     <article class="oss-project" aria-labelledby="oss-rustwing-title">
+      <div class="oss-project-content">
       <div class="oss-project-heading">
         <span class="oss-project-icon" aria-hidden="true"><i class="fas fa-bolt"></i></span>
         <span class="oss-category">实时通信</span>
@@ -66,7 +86,16 @@ description: Zany 的开源作品：DToken-Go 认证授权框架、BrowserFlow �
         <a class="oss-action oss-action-primary" href="https://github.com/Zany2/rust-wing" target="_blank" rel="noopener noreferrer" aria-label="查看 RustWing 源码"><i class="fab fa-github" aria-hidden="true"></i> 查看源码 <span aria-hidden="true">↗</span></a>
         <a class="oss-action" href="https://github.com/Zany2/rust-wing/blob/main/README_zh.md" target="_blank" rel="noopener noreferrer" aria-label="阅读 RustWing 中文文档">中文文档 <span aria-hidden="true">→</span></a>
       </footer>
+      </div>
+      <figure class="oss-history" aria-labelledby="oss-rustwing-history">
+        <figcaption id="oss-rustwing-history"><span>STAR HISTORY</span><strong>每一颗 Star，都是一份支持</strong></figcaption>
+        <a class="oss-history-chart" href="https://www.star-history.com/#Zany2/rust-wing&amp;Date" target="_blank" rel="noopener noreferrer" aria-label="查看 RustWing 的 GitHub 星标历史">
+          <img src="https://api.star-history.com/svg?repos=Zany2/rust-wing&amp;type=Date" width="640" height="440" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="RustWing 的 GitHub 星标历史曲线；图表暂不可用时可点击查看历史">
+        </a>
+        <a class="oss-history-link" href="https://www.star-history.com/#Zany2/rust-wing&amp;Date" target="_blank" rel="noopener noreferrer">查看完整星标历史 <span aria-hidden="true">↗</span></a>
+      </figure>
     </article>
   </div>
+  <p class="oss-history-note">星标曲线由 <a href="https://www.star-history.com/" target="_blank" rel="noopener noreferrer">Star History</a> 提供，更新可能有延迟；图表未加载时，可点击“查看完整星标历史”。</p>
   <p class="oss-closing"><i class="fas fa-code-branch" aria-hidden="true"></i> 如果项目对你有帮助，欢迎 Star、提交 Issue，或通过 Pull Request 一起改进。</p>
 </section>

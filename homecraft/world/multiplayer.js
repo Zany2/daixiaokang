@@ -51,7 +51,7 @@ export function mountMultiplayer({ stage, player, avatar, rig, config }, root) {
       else log.scrollTop = 0;
     }
   }
-  expand(innerWidth > 900);
+  expand(innerWidth > 900 && !matchMedia('(pointer:coarse)').matches);
   toggle.addEventListener('click', () => expand(body.hidden));
   log.addEventListener('scroll', () => {
     if (!body.hidden) followChat = log.scrollHeight - log.scrollTop - log.clientHeight < 50;

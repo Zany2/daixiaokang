@@ -28,6 +28,7 @@ With Node.js 22+ and the development dependencies installed, run in another term
 ```powershell
 npm run check
 npm run check:campus
+npm run check:mobile
 ```
 
 The campus check verifies non-overlapping building/road footprints, connected
@@ -36,6 +37,19 @@ building clicks on desktop and touch devices, walking, the map and weather.
 Screenshots are saved in the ignored `tools/.check/` directory. The generic
 check reports draw calls and triangle counts. Software-rendered browser frame
 times are not a measurement of phone GPU performance.
+
+The self-contained mobile check starts its own local server and mocks the
+multiplayer connection. It checks nine portrait, landscape and tablet sizes,
+touch target occlusion, flight-pad presses, chat, directory search, place cards,
+weather and the full map. Safe-area reservations and a reduced keyboard viewport
+are also exercised. Use `node tools/check-mobile.mjs --dist` to verify the build.
+
+On touch screens, the compact single-row brand and website links sit above the
+campus toolbar. Flight controls reserve the bottom corners; the minimap moves
+above the lift controls during flight. Chat starts collapsed. Expanded chat and
+the location directory use bounded sheets while surrounding HUD controls yield.
+The directory does not focus search automatically on touch devices. Sheet bounds
+follow VisualViewport changes so the software keyboard leaves the editor usable.
 
 ## Edit the campus
 

@@ -57,7 +57,17 @@ export function mountCampus(app) {
   stage.camera.far=6000;stage.camera.updateProjectionMatrix();
   // Ensure every destination remains reachable after later footprint edits.
   for(const s of STATIONS){const at=nav.nearestStand(...s.at);if(at&&nav.canStand(at.x,at.z))s.at=[at.x,at.z];}
-  function setDirectory(open){directory.hidden=!open;root.classList.toggle('campus-directory-open',open);directoryButton.setAttribute('aria-expanded',String(open));if(open)query.focus();}
+  // VisualViewport also shrinks when the software keyboard opens on iOS.
+  const syncViewport=()=>{
+    const viewport=window.visualViewport;
+    root.style.setProperty('--campus-view-height',`${viewport?.height??innerHeight}px`);
+    root.style.setProperty('--campus-view-top',`${viewport?.offsetTop??0}px`);
+  };
+  syncViewport();
+  window.visualViewport?.addEventListener('resize',syncViewport);
+  window.visualViewport?.addEventListener('scroll',syncViewport);
+  addEventListener('resize',syncViewport);
+  function setDirectory(open){directory.hidden=!open;root.classList.toggle('campus-directory-open',open);directoryButton.setAttribute('aria-expanded',String(open));if(open&&!matchMedia('(pointer:coarse)').matches)query.focus();}
   function filter(){const term=query.value.trim().toLowerCase();let count=0;for(const row of rows){const visible=(region==='all'||row.dataset.regionName===region)&&(!term||row.dataset.search.includes(term));row.hidden=!visible;if(visible)count++;}root.querySelector('.campus-no-results').hidden=count>0;}
   function frameOverview(){
     const base=innerWidth<700?INTRO.portrait:INTRO.pos,target=new THREE.Vector3(...INTRO.look),direction=new THREE.Vector3(...base).sub(target).normalize(),right=new THREE.Vector3().crossVectors(new THREE.Vector3(0,1,0),direction).normalize(),up=new THREE.Vector3().crossVectors(direction,right),v=new THREE.Vector3();
@@ -111,7 +121,8 @@ export function mountCampus(app) {
     if(start?.id===e.pointerId&&start.place&&pickPlace(e.clientX,e.clientY)===start.place){e.stopImmediatePropagation();visit(start.place);}
   },true);
   canvas.addEventListener('pointercancel',()=>{press=null;},true);
-  addEventListener('resize',()=>{if(rig.showcaseActive&&!panel?.open)overview();});
+  // Refit the camera without closing a directory when a keyboard resizes the view.
+  addEventListener('resize',()=>{if(rig.showcaseActive&&!panel?.open)frameOverview();});
   return {
     update(dt){
       if(!started&&window.__home){started=true;rig.recenter(player);frameOverview();rig.update(1,player);root.classList.add('ready');}

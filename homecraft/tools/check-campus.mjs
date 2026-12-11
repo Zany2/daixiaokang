@@ -224,7 +224,9 @@ try {
     await page.screenshot({path:`${out}${view.name}-map.png`});await page.keyboard.press('Escape');
     // Resizing between tall and landscape displays must refit the whole campus.
     for(const viewport of [{width:320,height:1000},{width:844,height:390}]){
-      await page.setViewportSize(viewport);await page.locator('[data-campus="overview"]').click();await settleOverview();
+      await page.setViewportSize(viewport);
+      if(!await page.locator('[data-campus="overview"]').isVisible())await page.locator('.campus-chat-toggle').click();
+      await page.locator('[data-campus="overview"]').click();await settleOverview();
       const clipped=await page.evaluate(async()=>{
         const THREE=await import('three'),{BOUNDS}=await import('@world/reference-layout.js'),outside=[];
         for(const x of [BOUNDS.x0,BOUNDS.x1])for(const z of [BOUNDS.z0,BOUNDS.z1]){

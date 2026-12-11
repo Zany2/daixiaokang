@@ -15,10 +15,11 @@
   transition: translate .45s cubic-bezier(.4, 0, .2, 1), opacity .3s ease;
 }
 
-/* 首页中间的主标题与打字文字随收纳按钮原地渐隐、渐显，不产生位移。 */
+/* 首页标题、打字文字和社交入口随收纳按钮原地渐隐、渐显。 */
 #page-header.full_page #site-title,
-#page-header.full_page #site-subtitle {
-  transition: opacity .55s ease-in-out, filter .55s ease-in-out, text-shadow 1s linear !important;
+#page-header.full_page #site-subtitle,
+#page-header.full_page #site_social_icons {
+  transition: opacity .55s ease-in-out, filter .55s ease-in-out, text-shadow 1s linear, visibility .55s ease-in-out !important;
 }
 
 #rightside > #rightside-config-hide {
@@ -122,10 +123,15 @@ html.site-nav-peek #site-nav-reveal:not(:focus-visible) {
 }
 
 html.site-ui-collapsed #page-header.full_page #site-title,
-html.site-ui-collapsed #page-header.full_page #site-subtitle {
+html.site-ui-collapsed #page-header.full_page #site-subtitle,
+html.site-ui-collapsed #page-header.full_page #site_social_icons {
   opacity: 0 !important;
   filter: brightness(1.45) blur(2px);
   pointer-events: none !important;
+}
+
+html.site-ui-collapsed #page-header.full_page #site_social_icons {
+  visibility: hidden;
 }
 
 html.site-ui-collapsed #fps,
@@ -156,6 +162,7 @@ html.site-ui-collapsed #rightside > #rightside-home-controls {
   #nav,
   #page-header.full_page #site-title,
   #page-header.full_page #site-subtitle,
+  #page-header.full_page #site_social_icons,
   #live2d-frame,
   #fps,
   #rightside > #rightside-config-hide,

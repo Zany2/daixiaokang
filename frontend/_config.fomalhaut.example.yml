@@ -1024,9 +1024,9 @@ inject:
     - <link rel="stylesheet" href="/css/stats.css?v=20261005">
     - <link rel="stylesheet" href="/css/article-taxonomy.css?v=20261009"> # 标签入口与分类卡片，跟随主题色和明暗模式
     - <link rel="stylesheet" href="/css/home-discovery.css?v=20261025-home2"> # 首页文章轮播与分类入口
-    - <link rel="stylesheet" href="/css/open-source-projects.css?v=20261024-projects5"> # 开源项目展示卡片
+    - <link rel="stylesheet" href="/css/open-source-projects.css?v=20261211-rows1"> # 开源项目横向列表与星标历史
     - <link rel="stylesheet" href="/css/footer-badges.css?v=20261010"> # 页脚站点信息双段式标识
-    - <link rel="stylesheet" href="/css/site-ui-toggle.css?v=20261025-peek3"> # 顶栏、首页标题文字、看板娘、FPS 与右侧按钮的收纳动画
+    - <link rel="stylesheet" href="/css/site-ui-toggle.css?v=20261120-social1"> # 顶栏、首页标题与社交入口、看板娘、FPS 与右侧按钮的收纳动画
     # 自建评论与留言 UI：表单、列表与交互统一到主题色与卡片语言。
     # 自建评论与留言板，配色跟随 --theme-color，独立作用域为 .zf。
     - <link rel="stylesheet" href="/css/feedback.css?v=20261025-ui10"> # 自建评论、留言板及手机端布局

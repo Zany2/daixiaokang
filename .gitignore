@@ -12,6 +12,7 @@ frontend/themes/fomalhaut/.git
 
 # Local deployment configuration
 /release/
+/deploy-server/
 /docker-compose.yaml
 /docker-compose.yml
 /nginx/nginx.conf
